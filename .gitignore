@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+node_modules/
+.participant-b-key.json
+*.key.json
+.env
